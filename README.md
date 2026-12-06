@@ -1,5 +1,6 @@
 # Chinook SQL Business Analysis
 
+[![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-3776AB?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 
 ## 📌 Project Overview
