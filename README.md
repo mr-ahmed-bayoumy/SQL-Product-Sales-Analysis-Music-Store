@@ -1,5 +1,7 @@
 # Chinook SQL Business Analysis
 
+[![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC292B?logo=microsoftsqlserver)](https://www.microsoft.com/sql-server)
+
 ## 📌 Project Overview
 
 This project analyzes the **Chinook digital media store database** using SQL Server to uncover insights into sales performance, customer behavior, product performance, artist and genre contribution, and revenue trends.
