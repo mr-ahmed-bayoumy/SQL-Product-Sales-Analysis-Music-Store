@@ -1,6 +1,6 @@
 # Chinook SQL Business Analysis
 
-[![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC292B?logo=microsoftsqlserver)](https://www.microsoft.com/sql-server)
+[![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-3776AB?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 
 ## 📌 Project Overview
 
