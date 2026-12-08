@@ -182,7 +182,6 @@ Through this project, I strengthened my ability to:
 * Translate SQL results into business insights and recommendations
 
 ---
-
 ## Author
-
-**Ahmed Mahmoud Bayoumy | Data Analyst**
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
