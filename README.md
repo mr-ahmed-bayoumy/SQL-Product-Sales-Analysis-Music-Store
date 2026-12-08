@@ -185,6 +185,4 @@ Through this project, I strengthened my ability to:
 
 ## Author
 
-**Ahmed Bayoumy**
-
-Data Analyst | SQL • Power BI • Python • Excel
+**Ahmed Mahmoud Bayoumy | Data Analyst**
